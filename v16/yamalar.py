@@ -1,5 +1,5 @@
 import re
-FILES=['sahne.js','canli.js','insan.js','kart.js','ders.js','oyuncu.js','film.js','ekip.js']
+FILES=['sahne.js','canli.js','insan.js','kart.js','ders.js','oyuncu.js','film.js','ekip.js','atolye.js','oyunlar.js','sehir.js','sade.js']
 def cut(a,b,new=''):
     """a ile başlayan, b'den hemen önce biten tek parçayı değiştirir."""
     global s
@@ -12,3 +12,6 @@ cut(" for(let i=0;i<7;i++){\n let X=149+i*48"," for(let i=0;i<Math.min(B.i,6);i+
 cut(" for(let j=0;j<2;j++){\n let X=194+j*150"," }\n requestAnimationFrame(loop)")
 # Açılış: ekranı kapatan film yerine menünün arkasında yaşayan kartpostal
 cut(" const layer=document.createElement('div');layer.className='intro9'","}\nfunction sessionStorage9()")
+
+# V18 · Ölçüm, mini oyunda izlenebilecek hızda akar. Hesap ve sonuç aynıdır.
+put("Math.min(2400,420+row.elapsedMs*.5)","sure18(row)")
