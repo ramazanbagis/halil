@@ -1,0 +1,45 @@
+/* AdaFest V16 · görsel katman */
+#world65.morning67 .sc62>img,#world65.sunset67 .sc62>img{filter:none}
+#world65>#still16{position:absolute;left:0;top:0;width:200%;height:200%;max-width:none;image-rendering:pixelated;pointer-events:none;z-index:0}
+#world65>.occ16{position:absolute;pointer-events:none;image-rendering:pixelated;z-index:7;opacity:.55}
+.concert11>img.setup11{inset:0;left:0;top:0;width:100%!important}
+#mini11 .minis16{position:absolute;left:0;top:0;width:100%;height:100%;image-rendering:pixelated}
+#world65 .stack16{position:absolute;width:6.25%;transform:translate(-50%,-92%);z-index:3;pointer-events:none;image-rendering:pixelated}
+#world65 .folk71.trot71 img{animation:none}
+#world65 .folk71:nth-child(5n){width:2.65%}
+#world65 .snap11:after{display:none}
+.team16{transform-origin:50% 100%}
+.hold16{position:absolute;pointer-events:none;display:none}
+.hold16.crate16{display:block;left:0;bottom:16%;width:100%;aspect-ratio:17/14;background-size:100% 100%;image-rendering:pixelated}
+.hold16.map16{display:block;left:8%;bottom:20%;width:84%;height:30%;border:.16cqw solid #503249;background:linear-gradient(90deg,#ffefb2 0 32%,#86cf57 32% 50%,#ffefb2 50% 66%,#39bfca 66%)}
+.pose16 img{transform:rotate(-4deg);transform-origin:50% 100%}
+.kneel16 img,.aim16 img{transform:scaleY(.9);transform-origin:50% 100%}
+.slip16{position:absolute;left:52%;bottom:26%;width:34%;height:20%;background:#fffbe7;border:.14cqw solid #503249}
+#world65 .crowd73.wait16{z-index:2}
+@media(prefers-reduced-motion:no-preference){
+ .nod16 img{animation:nod16 .7s steps(2) infinite alternate}@keyframes nod16{to{translate:0 -3%}}
+ .slip16{animation:slip16 5s var(--wait) steps(1) infinite}@keyframes slip16{0%{height:20%}55%{height:10%}}
+ #world65 .queue16:not(.leave16) img{animation:queue16 6.8s var(--wait) infinite}@keyframes queue16{0%,80%,100%{translate:0 0}84%,92%{translate:-9% 0}88%{translate:-9% -4%}}
+ #world65 .leave16{animation:leave16 4.6s var(--wait) ease-in both}#world65 .leave16 img{animation:queue16 .5s infinite}@keyframes leave16{0%{opacity:1}75%{opacity:1}100%{translate:var(--gx) var(--gy);opacity:0;visibility:hidden}}
+ .nap16 svg{transform-origin:50% 100%;animation:nap16 2.4s ease-in-out infinite alternate}@keyframes nap16{from{transform:scale(1.08,.62)}to{transform:scale(1.08,.7)}}
+ .stretch16 svg{transform-origin:20% 100%;animation:stretch16 1.5s ease-in-out both}@keyframes stretch16{0%,100%{transform:none}45%,65%{transform:scale(1.2,.84)}}
+ .wash16 svg{transform-origin:50% 100%;animation:wash16 .42s steps(2) infinite alternate}@keyframes wash16{to{transform:rotate(-5deg) scaleY(.95)}}
+ .trailpet63.sniff16 svg{transform-origin:70% 100%;animation:sniff16 .36s steps(2) infinite alternate}@keyframes sniff16{from{transform:rotate(-6deg)}to{transform:rotate(-10deg) translateX(-3%)}}
+}
+.vista66.vista16{animation:none}
+.vista16>.sc62,.vista16>.life63,.vista16>.banner63{transition:opacity .2s}
+.vista16:has(.back16)>:not(.back16,.card16){display:none}
+.vista16>canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none}
+@media(max-aspect-ratio:4/5){.vista66.vista16{left:0;translate:-8% -50%}}
+.card16{image-rendering:pixelated}
+.mark16{width:16px;height:16px;vertical-align:-3px;margin-right:7px;image-rendering:pixelated;pointer-events:none}
+.file16{position:relative;isolation:isolate}
+.file16:before{content:"";position:absolute;inset:-4px -8px;z-index:-1;border-radius:10px;background:var(--file16);opacity:.05;pointer-events:none}
+.seal16{position:absolute;right:2px;top:-8px;width:39px;height:39px;background:var(--seal16) center/100% no-repeat;image-rendering:pixelated;pointer-events:none;transform:rotate(-9deg)}
+@media(max-width:680px){.seal16{width:30px;height:30px;top:-4px}}
+@media(prefers-reduced-motion:no-preference){
+ .seal16,.caseSheet .stamp{animation:seal16 .62s cubic-bezier(.3,1.5,.5,1) .25s backwards}@keyframes seal16{from{opacity:0;scale:1.8;translate:0 -16px}60%{opacity:1;scale:.94;translate:0 0}}
+ #film67 .talk15:last-of-type{animation:speak16 1.5s .2s ease-out}@keyframes speak16{0%,100%{box-shadow:0 0 0 0 #ffdc8200}30%,60%{box-shadow:0 0 0 3px #ffdc82}}
+ #film67 .build9{animation-delay:1.5s}
+}
+.splash66:has(.vista16):before{background:linear-gradient(180deg,#10163222 0%,transparent 30%,#12132a26 78%,#10153188),radial-gradient(ellipse at 50% 53%,#1319446b 14%,transparent 48%)}
