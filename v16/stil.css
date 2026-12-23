@@ -43,3 +43,48 @@
  #film67 .build9{animation-delay:1.5s}
 }
 .splash66:has(.vista16):before{background:linear-gradient(180deg,#10163222 0%,transparent 30%,#12132a26 78%,#10153188),radial-gradient(ellipse at 50% 53%,#1319446b 14%,transparent 48%)}
+/* V17 · Sinematik ve ekiple tanışma */
+#app .perde17,main.perde17{position:fixed;inset:0;z-index:40;width:100%;max-width:none;margin:0;padding:0;overflow:hidden;background:#17152c;display:flex;flex-direction:column;font-family:"Trebuchet MS",sans-serif}
+.perde17 .arka17{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.perde17 .kara17{position:absolute;inset:0;background:#080714;opacity:0;pointer-events:none}
+.perde17:before,.perde17:after{content:"";position:absolute;left:0;right:0;height:0;background:#080714;transition:height .5s;z-index:1;pointer-events:none}.perde17:before{top:0}.perde17:after{bottom:0}
+.perde17.film17:before,.perde17.film17:after{height:5.5vh}
+.ust17{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:14px 18px;pointer-events:none}.ust17>*{pointer-events:auto}
+.film17 .ust17{padding-top:calc(5.5vh + 12px)}
+.tanis17{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;background:#1b1938e6;color:#ffe089;border:2px solid #3f3b6b;border-radius:10px;padding:7px 13px;font-size:15px}.tanis17 span{color:#fff;margin-left:-8px}
+.tanis17 i{display:flex;gap:5px}.tanis17 u{width:10px;height:10px;background:#4a4778;text-decoration:none}.tanis17 .tam17{background:#70ffe0}.tanis17 .simdi17{background:#ffcf59}
+.arac17{display:flex;align-items:center;gap:8px}.arac17 small{color:#e4e2ff;background:#1b1938c9;border-radius:8px;padding:5px 9px;font-size:13px}
+#app .arac17 button{background:#1b1938e6;color:#fff;border:2px solid #3f3b6b;border-radius:9px;padding:7px 12px;font:700 14px/1.2 "Trebuchet MS",sans-serif;box-shadow:none;min-height:36px}
+.yazi17{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;padding:0 20px 11vh;text-align:center;pointer-events:none}.yazi17>button{pointer-events:auto}
+.yazi17>p{margin:0;max-width:760px;color:#fff;background:#14122bd9;border-radius:12px;padding:12px 20px;font-size:clamp(17px,2.7vh,23px);line-height:1.4;text-wrap:balance}
+.yazi17.baslik17{justify-content:center;padding-bottom:4vh}.yazi17 h1{margin:0;color:#ffe089;font:900 clamp(38px,9vw,104px)/1 "Trebuchet MS",sans-serif;letter-spacing:.05em;text-shadow:0 5px #7a3a4c,0 9px #1b1938}
+.yazi17.baslik17>p{font-weight:700}.yazi17.gun17 h1{font-size:clamp(30px,6.4vw,78px);letter-spacing:.02em}
+.yazi17.yol17{padding-bottom:6vh}.yazi17.yol17 b{color:#ffe089}
+#app .perde17 .gold69{background:#ffcf59;color:#1b2241;border:2px solid #482b32;border-radius:10px;box-shadow:0 3px #ae6235;padding:10px 18px;font:700 16px/1.25 "Trebuchet MS",sans-serif;min-height:44px}
+#app .perde17 .gold69:disabled{opacity:.55}#app .perde17 button:focus-visible{outline:3px solid #70ffe0;outline-offset:2px}
+.kutu17{position:relative;z-index:2;flex:none;display:grid;grid-template-columns:auto 1fr;gap:4px 20px;width:min(1060px,calc(100% - 28px));margin:0 auto 16px;padding:16px 20px;background:#fff4d5;color:#192443;border:4px solid #2a2547;border-radius:16px;box-shadow:inset 0 0 0 3px #e2b97c,0 6px #11102a}
+.kutu17[hidden]{display:none}.film17 .kutu17{margin-bottom:calc(5.5vh + 12px)}
+.kutu17 .portre17{grid-row:1/4;width:clamp(120px,20vh,168px);aspect-ratio:1;image-rendering:pixelated;border:4px solid #2a2547;border-radius:12px;align-self:center;background:#bfe3d2}
+.soz17 strong{color:#8c4329;font-size:18px}.soz17 small{color:#6a5140;margin-left:10px;font-weight:600}.soz17 p{margin:6px 0 0;font-size:clamp(17px,2.5vh,21px);line-height:1.42;color:#162439;min-height:2.84em}.soz17 p:focus{outline:0}.bekle17{color:transparent}
+.soru17 .soz17 p{font-weight:700;min-height:0;font-size:clamp(16px,2.4vh,20px)}
+.kutu17 .nav69{grid-column:2;display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+#app .kutu17 .prev69{background:none;border:2px solid #ac8a62;color:#54404a;box-shadow:none;border-radius:10px;padding:8px 14px;font:700 15px/1.2 "Trebuchet MS",sans-serif}#app .kutu17 .prev69:disabled{visibility:hidden}
+.kutu17 .choices69{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
+#app .kutu17 .choice{display:flex;align-items:center;gap:9px;margin:0;min-height:46px;padding:8px 13px;text-align:left;white-space:normal;background:#ffffff8c;border:2px solid #d9b98a;border-radius:10px;box-shadow:none;color:#1f2a47;font:600 16px/1.32 "Trebuchet MS",sans-serif}
+#app .kutu17 .choice:before{content:"▸";color:#b0623a;flex:none}#app .kutu17 .choice:hover{background:#fff;border-color:#8c6a40;transform:none}
+#app .kutu17 .choice[aria-pressed=true]{background:#dfe4ff;border-color:#4b55a8;box-shadow:inset 0 0 0 1px #4b55a8}#app .kutu17 .choice:after{display:none}
+.sepet17{display:grid;gap:6px;min-width:210px;background:#fff;color:#1f2a47;border:5px solid #2a2547;border-radius:10px;padding:12px 16px;font-size:16px;text-align:left}.sepet17 span{background:#ffe3ee;border-radius:6px;padding:5px 9px;font-weight:700}.sepet17 span+span{background:#d6f3f6}.sepet17 em{font-style:normal;font-weight:800;border-top:2px dashed #b9bdd3;padding-top:6px}
+.film17 .yazi17:has(.sepet17){align-items:flex-start;justify-content:center;padding:0 0 0 max(20px,8vw)}
+.defter17{display:grid;grid-template-columns:1fr 1fr;width:min(300px,64vw);background:#fffbe7;border:5px solid #b95a4a;border-radius:9px;color:#54618d;text-align:left;box-shadow:0 5px #11102a88}.defter17>div{padding:7px 13px 10px}.defter17>div+div{border-left:2px solid #dccfae}.defter17 b{color:#8c4329;font-size:15px}.defter17 i{display:block;height:3px;background:#9aa3c6;margin:7px 0 0}.defter17 i:nth-of-type(2n){width:72%}.defter17 i:nth-of-type(3n){width:86%}
+.perde17:not(.film17) .yazi17:has(.defter17){align-items:center;justify-content:flex-start;padding:0}
+body:has(.perde17){overflow:hidden}
+@media(max-width:680px){
+ .kutu17{padding:11px 12px;gap:2px 11px;margin-bottom:9px;width:calc(100% - 14px)}.kutu17 .portre17{width:74px;grid-row:1;align-self:start;border-width:3px}
+ .kutu17 .choices69,.kutu17 .nav69{grid-column:1/3}.kutu17 .choices69{grid-template-columns:1fr;gap:6px}#app .kutu17 .choice{font-size:15px;min-height:42px;padding:6px 10px}
+ .soz17 p,.soru17 .soz17 p{font-size:16px;line-height:1.35}.soz17 small{display:block;margin:0}.ust17{padding:9px 8px;gap:6px}.tanis17{font-size:13px;padding:6px 9px}.arac17{gap:5px}.arac17 small{font-size:12px;padding:4px 6px}#app .arac17 button{font-size:13px;padding:6px 9px}
+ .sepet17{min-width:150px;font-size:14px}.defter17{width:240px;font-size:13px}
+}
+@media(max-height:560px){.kutu17 .portre17{width:92px}.kutu17{padding:9px 14px;margin-bottom:6px}.soz17 p{min-height:0}.film17 .kutu17{margin-bottom:8px}.perde17.film17:before,.perde17.film17:after{height:0}.film17 .ust17{padding-top:10px}}
+.yazi17.baslik17:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 52%,#120f2bd9 0,#120f2b80 38%,transparent 70%)}
+.yazi17 h1{color:#ffd76b;-webkit-text-stroke:clamp(5px,.9vw,11px) #1b1938;paint-order:stroke fill;text-shadow:0 7px #1b1938}
+.yazi17.gun17{justify-content:flex-end;padding-bottom:9vh}.yazi17.gun17:before{background:linear-gradient(transparent 45%,#120f2bd9 78%)}

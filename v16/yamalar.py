@@ -1,5 +1,5 @@
 import re
-FILES=['sahne.js','canli.js','insan.js','kart.js','ders.js']
+FILES=['sahne.js','canli.js','insan.js','kart.js','ders.js','oyuncu.js','film.js','ekip.js']
 def cut(a,b,new=''):
     """a ile başlayan, b'den hemen önce biten tek parçayı değiştirir."""
     global s
