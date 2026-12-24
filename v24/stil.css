@@ -1,0 +1,28 @@
+/* V24 · ışık katmanı: tabelalar gece de okunur */
+#world65>.golge24{z-index:8;mix-blend-mode:multiply;pointer-events:none;image-rendering:auto}
+#land62 #world65 .pin62,#world65 .home67,#world65 .port62,#world65 .aim63,#world65 .sign71{z-index:9}
+#world65 .birdTree11{z-index:7}
+/* V24 · yeni yürüyüş kareleri: eski saç yamaları gerekmez */
+#feet62 .turn11,#walker55 .turn11{display:none!important}
+/* V24 · soru kartları */
+@keyframes dagit24{from{opacity:0;translate:0 26px;rotate:2deg}}
+.kutu17 .choice,.exchange14 .choice{cursor:grab;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#app .kutu17 .choice:before{content:attr(data-no);display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#2a2547;color:#ffe9b8;font:800 14px/1 "Trebuchet MS",sans-serif}
+#app .kutu17 .choice[aria-pressed=true]:before{background:#4b55a8;color:#fff}
+.giden24{opacity:.35}
+#app .choice.ucan24{position:fixed;z-index:60;margin:0;pointer-events:none;box-shadow:0 9px 20px #17152c66;animation:none}
+#app .choice.tutulan24{cursor:grabbing}
+.birak24 .arka17,.birak24.kurul24{outline:4px dashed #ffdb76;outline-offset:-10px}
+@media(prefers-reduced-motion:no-preference){
+ .kutu17 .choice:not(.ucan24),.exchange14 .choice:not(.ucan24){animation:dagit24 .3s cubic-bezier(.2,.9,.3,1.2) backwards;animation-delay:calc(var(--j,0)*70ms + 90ms);transition:translate .14s,background .14s,border-color .14s}
+ .kutu17 .choice:hover,.exchange14 .choice:hover{translate:0 -3px}
+ .kutu17 .choice:active{translate:0 1px}
+}
+/* V24 · kurul, Selin ve konuşma sahneleri */
+.exchange14 .hall14.kurul24{height:clamp(130px,27vh,270px);overflow:hidden;position:relative;background:#3c3157}
+.floor55 .odaCanli24{position:absolute;inset:0;width:100%;height:100%;background:none;border-radius:0;pointer-events:none}
+.kurul24 .tuval18{border-radius:0;position:absolute;inset:0;width:100%;height:100%;display:block}
+#guide .selin21 header{display:flex!important}#guide .selin21 header{justify-content:flex-start;padding:7px 12px}#guide .selin21 header>div{display:block}#guide .selin21 header b{color:#fff;font-size:14px}
+.selinSahne24{border:3px solid #18354c;border-radius:14px;overflow:hidden;margin-bottom:10px;line-height:0}
+.selinSahne24 .tuval18{display:block;width:100%}
+.tuval18.konusan24{display:block;background:none;border-radius:0;width:clamp(96px,min(19vw,24vh),230px);height:clamp(96px,min(19vw,24vh),230px)}
